@@ -1,0 +1,69 @@
+{
+  "patagonia": [
+    "sky",
+    "far"
+  ],
+  "sakura": [
+    "sky",
+    "far"
+  ],
+  "snow": [
+    "sky",
+    "far"
+  ],
+  "desert": [
+    "sky",
+    "far"
+  ],
+  "rionight": [
+    "sky",
+    "far",
+    "near"
+  ],
+  "beach": [
+    "sky",
+    "far"
+  ],
+  "city": [
+    "sky",
+    "far",
+    "near"
+  ],
+  "rain": [
+    "sky",
+    "far"
+  ],
+  "lakes": [
+    "sky",
+    "far"
+  ],
+  "mexico": [
+    "sky",
+    "far"
+  ],
+  "fields": [
+    "sky",
+    "far"
+  ],
+  "autumn": [
+    "sky",
+    "far"
+  ],
+  "forest": [
+    "sky",
+    "far"
+  ],
+  "tokyo": [
+    "sky",
+    "far",
+    "near"
+  ],
+  "outback": [
+    "sky",
+    "far"
+  ],
+  "sunset": [
+    "sky",
+    "far"
+  ]
+}

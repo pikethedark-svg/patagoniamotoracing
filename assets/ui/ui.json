@@ -1,0 +1,32 @@
+{
+    "panel":  {
+                  "slice":  24
+              },
+    "button":  {
+                   "slice":  18
+               },
+    "button-on":  {
+                      "slice":  18
+                  },
+    "menu-bg":  {
+
+                },
+    "pad-left":  {
+
+                 },
+    "pad-right":  {
+
+                  },
+    "pad-acel":  {
+
+                 },
+    "pad-freio":  {
+
+                  },
+    "pad-turbo":  {
+
+                  },
+    "pad-pause":  {
+
+                  }
+}

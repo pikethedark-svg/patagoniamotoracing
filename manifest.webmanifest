@@ -1,0 +1,14 @@
+{
+  "name": "Patagonia Moto Racing",
+  "short_name": "Patagonia",
+  "description": "Corrida de moto arcade do Moto Grupo Patagonia.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#05060f",
+  "theme_color": "#05060f",
+  "icons": [
+    { "src": "assets/icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

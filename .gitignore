@@ -1,0 +1,11 @@
+# Fotos originais dos membros (referência para as artes; o jogo não usa)
+imagens/
+# Versão antiga em arquivo único
+backup/
+# Artes recusadas
+assets/_rascunhos/
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+node_modules/
