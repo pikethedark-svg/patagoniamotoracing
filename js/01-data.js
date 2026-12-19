@@ -20,6 +20,10 @@ const BIKES = [
   { slug: "knuckles", n: "KNUCKLES", f: "MOISES", a: "KNUCKLES", d: "TORQUE BRUTO", max: 8250, acc: 1.14, grip: 0.98, nit: 3, col: "#5a8cff", lights: [], fallback: "legacy/red-sport" },
   { slug: "badboy", n: "BADBOY", f: "PETER", a: "BADBOY", d: "EQUILIBRADO", max: 8180, acc: 1.06, grip: 1.08, nit: 3, col: "#ff3070", lights: [], fallback: "legacy/red-sport" },
   { slug: "pazze", n: "PAZZE", f: "SULIVAN", a: "PAZZE", d: "GIRO ALTO", max: 8330, acc: 0.94, grip: 1.0, nit: 3, col: "#ff9a20", lights: [], fallback: "legacy/red-sport" },
+  { slug: "legendario", n: "LEGENDARIO", f: "DARIO", a: "LEGENDARIO", d: "LENDA DA ESTRADA", max: 8300, acc: 1.08, grip: 1.0, nit: 3, col: "#7cd020", lights: [], fallback: "legacy/red-sport" },
+  { slug: "piloto", n: "O PILOTO", f: "EVANILSON", a: "O PILOTO", d: "PILOTO DE PISTA", max: 8360, acc: 0.88, grip: 0.96, nit: 3, col: "#30b0ff", lights: [], fallback: "legacy/red-sport" },
+  { slug: "jack", n: "JACK", f: "JAQUESON", a: "JACK", d: "AVENTUREIRO", max: 8050, acc: 1.1, grip: 1.15, nit: 3, col: "#ff6040", lights: [], fallback: "legacy/red-sport" },
+  { slug: "baiano", n: "BAIANO", f: "TIAGO", a: "BAIANO", d: "NINJA DA NOITE", max: 8120, acc: 1.12, grip: 1.12, nit: 3, col: "#b8c0d0", lights: [], fallback: "legacy/red-sport" },
 ];
 const RIDER_DIR = "assets/riders/";
 const TR = [
@@ -367,8 +371,8 @@ const TH = {
     mus: [3, 0],
   },
 };
-const PTS = [15, 12, 10, 8, 6, 5, 4, 3, 2, 1, 0, 0, 0],
-  CASH = [14000, 11000, 9000, 7500, 6000, 5000, 4000, 3200, 2500, 2000, 1600, 1300, 1000],
+const PTS = [15, 12, 10, 8, 6, 5, 4, 3, 2, 1, 0, 0, 0, 0, 0, 0, 0],
+  CASH = [14000, 11000, 9000, 7500, 6000, 5000, 4000, 3200, 2500, 2000, 1600, 1300, 1000, 900, 800, 700, 600],
   QUAL = 4;
 const UP = [
     ["mot", "MOTOR", "VELOCIDADE MÁX."],

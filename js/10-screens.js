@@ -190,7 +190,7 @@ SC.bike = {
       ctx.globalAlpha = 1;
       txt("VRUUUM!", 75, 40, { a: "center", z: 16, c: "#f8d020" });
     }
-    for (let i = 0; i < BIKES.length; i++) R_(ctx, i == BS.i ? "#f8d020" : "#3a4880", 48 + i * 8, 177, 5, 5);
+    for (let i = 0; i < BIKES.length; i++) R_(ctx, i == BS.i ? "#f8d020" : "#3a4880", 75 - BIKES.length * 3 + i * 6, 177, 4, 4);
   },
   left() {
     chg(-1);
